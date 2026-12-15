@@ -24,6 +24,14 @@ a{color:#16233F}a:hover{color:#2F4E9A}
 @supports (animation-timeline:view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}
 @media (prefers-reduced-motion:reduce){.spin,.mq,.ph,.rv{animation:none}}
 </style>
+<style>
+.ph{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(var(--r)) scale(var(--s,1));transition:transform .35s cubic-bezier(.2,.9,.3,1.2),box-shadow .35s;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ph:hover,.ph.on{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(0deg) scale(1.07);box-shadow:0 26px 50px rgba(22,35,63,.3);z-index:2;animation-play-state:paused}
+.ph.tilting{transition:transform .08s linear,box-shadow .35s}
+.js .rv{animation:none;opacity:0;transform:translateY(70px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv:nth-child(2){transition-delay:.12s}.js .rv:nth-child(3){transition-delay:.24s}
+</style>
 </head>
 <body>
 <div dir="rtl" style="font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; color: #16233F; background: #FFF8DF">
@@ -176,5 +184,15 @@ a{color:#16233F}a:hover{color:#2F4E9A}
 </footer>
 
 </div>
+<script>
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.1});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+document.querySelectorAll('.ph').forEach(function(f){
+  f.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=f.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-0.5,y=(e.clientY-r.top)/r.height-0.5;f.classList.add('tilting');f.style.setProperty('--ry',(x*16)+'deg');f.style.setProperty('--rx',(-y*16)+'deg')});
+  f.addEventListener('pointerleave',function(){f.classList.remove('tilting');f.style.setProperty('--rx','0deg');f.style.setProperty('--ry','0deg')});
+  f.addEventListener('click',function(){var on=f.classList.contains('on');document.querySelectorAll('.ph.on').forEach(function(o){o.classList.remove('on')});if(!on)f.classList.add('on')});
+});
+</script>
 </body>
 </html>
