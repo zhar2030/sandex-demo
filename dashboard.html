@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>لوحة التحكم التنفيذية | ساند اكس</title>
+<link rel="icon" href="assets/sandex-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F7F9}
+*{box-sizing:border-box}
+.nv a{display:block;padding:10px 14px;border-radius:8px;color:#556070;text-decoration:none;font-size:14px;line-height:24px}
+.nv a:hover{background:#F1F3F6;color:#0F172A}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:13.5px}
+.t th,.t td{padding:13px 10px;text-align:start;border-bottom:1px solid #EEF0F3;font-weight:400}
+.t thead th{color:#556070;font-weight:500;font-size:12.5px}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+</style>
+</head>
+<body>
+<div dir="rtl" style="display: flex; flex-wrap: wrap; min-height: 100vh; font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; color: #0F172A; font-variant-numeric: tabular-nums">
+
+<nav class="nv" aria-label="القائمة الرئيسية" style="flex: 1 1 232px; background: #FFFFFF; border-inline-end: 1px solid #E6E8EC; padding: 28px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 17px; font-weight: 700; padding: 0 14px 4px">ساند اكس</div>
+<div style="font-size: 12.5px; color: #556070; padding: 0 14px 20px">إدارة المطاعم السحابية</div>
+<a href="dashboard.html" style="background: #EAF0FF; color: #1E4FD8; font-weight: 600">لوحة التحكم</a>
+<a href="costs.html">التكاليف والربحية</a>
+<a href="inventory.html">المخزون والهدر</a>
+<a href="#">المبيعات والطلبات</a>
+<a href="#">المشتريات والموردون</a>
+<a href="#">الوصفات</a>
+<a href="#">الإنتاج والتحضير</a>
+<a href="#">الموظفون والرواتب</a>
+<a href="#">التقارير المالية</a>
+<a href="#">سجل التدقيق</a>
+<div style="margin-top: auto; padding: 32px 14px 0; font-size: 12.5px; color: #556070">by Garson</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 24px">
+
+<header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div>
+<h1 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.4">لوحة التحكم التنفيذية</h1>
+<div style="font-size: 14px; color: #556070; margin-top: 4px">الاثنين 14 ديسمبر 2026 · المدير العام</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<span style="font-size: 12.5px; color: #8A3D0B; background: #FFF1E6; border-radius: 999px; padding: 6px 12px">بيانات توضيحية</span>
+<button type="button" style="font: inherit; font-size: 14px; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D5D9E0; background: #FFFFFF; color: #0F172A">كل الفروع والمطابخ</button>
+<button type="button" style="font: inherit; font-size: 14px; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D5D9E0; background: #FFFFFF; color: #0F172A">اليوم</button>
+<button type="button" style="font: inherit; font-size: 14px; font-weight: 500; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 0; background: #1E4FD8; color: #FFFFFF">تصدير Excel / PDF</button>
+</div>
+</header>
+
+<section aria-label="مؤشرات اليوم" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">مبيعات اليوم</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 8px">18,450 <span style="font-size: 14px; font-weight: 500; color: #556070">ر.س</span></div>
+<div style="font-size: 13px; color: #1E4FD8; margin-top: 6px"><span dir="ltr">+8.2%</span> عن أمس</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">عدد الطلبات</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 8px">412</div>
+<div style="font-size: 13px; color: #556070; margin-top: 6px">963 وجبة · متوسط الطلب 44.78 ر.س</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">نسبة تكلفة الطعام</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 8px">32.4%</div>
+<div style="font-size: 13px; color: #A8480C; margin-top: 6px">أعلى من المستهدف 30% · التكلفة 5,980 ر.س</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">الهدر اليوم</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 8px">386 <span style="font-size: 14px; font-weight: 500; color: #556070">ر.س</span></div>
+<div style="font-size: 13px; color: #556070; margin-top: 6px">2.1% من المبيعات</div>
+</div>
+</section>
+
+<section aria-label="مؤشرات الشهر" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">مبيعات ديسمبر حتى اليوم</div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 8px">256,150 <span style="font-size: 13px; font-weight: 500; color: #556070">ر.س</span></div>
+<div style="height: 6px; background: #EEF0F3; border-radius: 999px; margin-top: 12px"><div style="width: 95%; height: 6px; background: #1E4FD8; border-radius: 999px"></div></div>
+<div style="font-size: 13px; color: #556070; margin-top: 8px">95% من مستهدف 270,000</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">قيمة المخزون الحالي</div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 8px">84,600 <span style="font-size: 13px; font-weight: 500; color: #556070">ر.س</span></div>
+<div style="font-size: 13px; color: #A8480C; margin-top: 26px">4 مواد بلغت الحد الأدنى</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">مجمل الربح</div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 8px">173,150 <span style="font-size: 13px; font-weight: 500; color: #556070">ر.س</span></div>
+<div style="font-size: 13px; color: #556070; margin-top: 26px">67.6% من الإيرادات</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 20px">
+<div style="font-size: 13.5px; color: #556070">الربح التشغيلي</div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 8px">48,650 <span style="font-size: 13px; font-weight: 500; color: #556070">ر.س</span></div>
+<div style="font-size: 13px; color: #556070; margin-top: 26px">19.0% بعد قيد المصروفات التشغيلية</div>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 2 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">المبيعات وتكلفة المواد — آخر 7 أيام</h2>
+<div style="display: flex; gap: 16px; font-size: 12.5px; color: #556070">
+<span><span style="display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: #1E4FD8; margin-inline-end: 6px"></span>المبيعات</span>
+<span><span style="display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: #F0A868; margin-inline-end: 6px"></span>تكلفة المواد</span>
+</div>
+</div>
+<div role="img" aria-label="أعمدة المبيعات وتكلفة المواد اليومية لآخر سبعة أيام" style="display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; height: 200px; margin-top: 20px; border-bottom: 1px solid #E6E8EC">
+
+<div style="flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 6px">
+<div style="width: 22px; height: 109px; background: #1E4FD8; border-radius: 5px 5px 0 0"></div>
+<div style="width: 22px; height: 35px; background: #F0A868; border-radius: 5px 5px 0 0"></div>
+</div>
+
+<div style="flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 6px">
+<div style="width: 22px; height: 121px; background: #1E4FD8; border-radius: 5px 5px 0 0"></div>
+<div style="width: 22px; height: 39px; background: #F0A868; border-radius: 5px 5px 0 0"></div>
+</div>
+
+<div style="flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 6px">
+<div style="width: 22px; height: 127px; background: #1E4FD8; border-radius: 5px 5px 0 0"></div>
+<div style="width: 22px; height: 41px; background: #F0A868; border-radius: 5px 5px 0 0"></div>
+</div>
+
+<div style="flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 6px">
+<div style="width: 22px; height: 172px; background: #1E4FD8; border-radius: 5px 5px 0 0"></div>
+<div style="width: 22px; height: 56px; background: #F0A868; border-radius: 5px 5px 0 0"></div>
+</div>
+
+<div style="flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 6px">
+<div style="width: 22px; height: 153px; background: #1E4FD8; border-radius: 5px 5px 0 0"></div>
+<div style="width: 22px; height: 50px; background: #F0A868; border-radius: 5px 5px 0 0"></div>
+</div>
+
+<div style="flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 6px">
+<div style="width: 22px; height: 123px; background: #1E4FD8; border-radius: 5px 5px 0 0"></div>
+<div style="width: 22px; height: 40px; background: #F0A868; border-radius: 5px 5px 0 0"></div>
+</div>
+
+<div style="flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 6px">
+<div style="width: 22px; height: 133px; background: #1E4FD8; border-radius: 5px 5px 0 0"></div>
+<div style="width: 22px; height: 43px; background: #F0A868; border-radius: 5px 5px 0 0"></div>
+</div>
+
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: 12.5px; color: #556070">
+
+<div style="flex: 1; text-align: center">الثلاثاء<br><span style="color: #0F172A; font-weight: 500">15.2 ألف</span></div>
+
+<div style="flex: 1; text-align: center">الأربعاء<br><span style="color: #0F172A; font-weight: 500">16.8 ألف</span></div>
+
+<div style="flex: 1; text-align: center">الخميس<br><span style="color: #0F172A; font-weight: 500">17.6 ألف</span></div>
+
+<div style="flex: 1; text-align: center">الجمعة<br><span style="color: #0F172A; font-weight: 500">23.9 ألف</span></div>
+
+<div style="flex: 1; text-align: center">السبت<br><span style="color: #0F172A; font-weight: 500">21.3 ألف</span></div>
+
+<div style="flex: 1; text-align: center">الأحد<br><span style="color: #0F172A; font-weight: 500">17.1 ألف</span></div>
+
+<div style="flex: 1; text-align: center">الاثنين<br><span style="color: #0F172A; font-weight: 500">18.4 ألف</span></div>
+
+</div>
+</div>
+
+<div style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">مبيعات اليوم حسب القناة</h2>
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 13.5px"><span>منصة توصيل (أ)</span><span>7,750 · 42%</span></div>
+<div style="height: 8px; background: #EEF0F3; border-radius: 999px; margin-top: 8px"><div style="width: 42%; height: 8px; background: #1E4FD8; border-radius: 999px"></div></div>
+</div>
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 13.5px"><span>منصة توصيل (ب)</span><span>5,535 · 30%</span></div>
+<div style="height: 8px; background: #EEF0F3; border-radius: 999px; margin-top: 8px"><div style="width: 30%; height: 8px; background: #1E4FD8; border-radius: 999px"></div></div>
+</div>
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 13.5px"><span>الطلب المباشر</span><span>3,690 · 20%</span></div>
+<div style="height: 8px; background: #EEF0F3; border-radius: 999px; margin-top: 8px"><div style="width: 20%; height: 8px; background: #1E4FD8; border-radius: 999px"></div></div>
+</div>
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 13.5px"><span>نقاط البيع POS</span><span>1,475 · 8%</span></div>
+<div style="height: 8px; background: #EEF0F3; border-radius: 999px; margin-top: 8px"><div style="width: 8%; height: 8px; background: #1E4FD8; border-radius: 999px"></div></div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 2 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 24px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">بانتظار اعتمادك</h2>
+<span style="font-size: 12.5px; color: #1E4FD8; background: #EAF0FF; border-radius: 999px; padding: 4px 12px">4 معاملات</span>
+</div>
+<div style="overflow-x: auto; margin-top: 8px">
+<table class="t" style="min-width: 560px">
+<thead><tr>
+<th scope="col" style="width: 16%">الرقم</th>
+<th scope="col" style="width: 17%">النوع</th>
+<th scope="col" style="width: 31%">البيان</th>
+<th scope="col" style="width: 16%">القيمة (ر.س)</th>
+<th scope="col" style="width: 20%">الحالة</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight: 500; white-space: nowrap">PR-1042</th><td>طلب شراء</td><td>دجاج طازج 250 كجم</td><td>4,125</td><td>راجعه المشرف</td></tr>
+<tr><th scope="row" style="font-weight: 500; white-space: nowrap">PR-1043</th><td>طلب شراء</td><td>مواد تغليف</td><td>2,860</td><td>راجعه المشرف</td></tr>
+<tr><th scope="row" style="font-weight: 500; white-space: nowrap">ADJ-0217</th><td>تسوية مخزنية</td><td>فرق جرد زيت القلي <span dir="ltr">−6</span> لتر</td><td>54</td><td>راجعه المشرف</td></tr>
+<tr><th scope="row" style="font-weight: 500; white-space: nowrap">CNT-0031</th><td>محضر جرد</td><td>جرد المستودع الرئيسي</td><td>1,240</td><td>بانتظار المطابقة</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">تنبيهات المخزون</h2>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px"><span>صدور دجاج</span><span style="color: #A8480C">18 كجم · الحد 25</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px"><span>خبز برجر</span><span style="color: #A8480C">140 قطعة · الحد 200</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px"><span>جبن شيدر</span><span style="color: #A8480C">6 كجم · الحد 8</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px"><span>علب تغليف وسط</span><span style="color: #A8480C">320 قطعة · الحد 500</span></div>
+<div style="border-top: 1px solid #EEF0F3; padding-top: 14px; font-size: 13.5px; color: #556070">3 دفعات تنتهي صلاحيتها خلال 3 أيام</div>
+<a href="inventory.html" style="font-size: 13.5px; font-weight: 500; color: #1E4FD8; text-decoration: none; padding: 10px 0">عرض المخزون والهدر</a>
+</div>
+</section>
+
+</main>
+</div>
+</body>
+</html>
